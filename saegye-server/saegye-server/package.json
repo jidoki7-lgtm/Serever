@@ -1,0 +1,10 @@
+{
+  "name": "saegye-munyang",
+  "version": "1.0.0",
+  "description": "사계의 문양 - 제1장 겨울의 숙청 (멀티플레이 서버 버전)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED",
+  "private": true
+}
